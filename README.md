@@ -4,6 +4,7 @@
 > Supports **ChatGPT (`chatgpt.com`)**, **Claude (`claude.ai`)**, and **Gemini (`gemini.google.com`)**
 
 [![Chrome Web Store](https://img.shields.io/badge/Chrome%20Web%20Store-Free%20Install-2563eb?style=flat-square&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/mdckdfnpajfofkfpaindnfpjjeepganh)
+[![Version](https://img.shields.io/badge/Latest%20Build-v3.7.2-2f5af6?style=flat-square)](https://wonit0515.github.io/k-token-saver/guide.html)
 [![Platform](https://img.shields.io/badge/Platform-Chrome%20MV3-4f46e5?style=flat-square)](https://chromewebstore.google.com/detail/mdckdfnpajfofkfpaindnfpjjeepganh)
 [![Privacy](https://img.shields.io/badge/Server%20Transmission-0%20Bytes%20(100%25%20Local)-10b981?style=flat-square)](./PRIVACY.md)
 [![Sponsors](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ea4aaa?style=flat-square&logo=githubsponsors)](https://github.com/sponsors/Wonit0515)
@@ -21,13 +22,24 @@
   모든 한국어 구문 분석·배제 조건 분리·코드블록 보호가 **사용자 브라우저 메모리 내부(`<1ms`)**에서만 동작합니다. 입력한 프롬프트나 사내 문서가 외부 백엔드 서버로 전송되지 않습니다.
 - **🗜️ Free (영구 무료 · 무제한 `초압축`)**
   - 불필요한 구어체·보조사·사족을 정리하고 핵심 과업과 배제 조건(`STRICT_EXCLUSION`)을 정돈합니다.
-  - ```` ```코드블록``` ```` 및 에러 로그 원형 100% 보존 (코드블록 무손실 격리).
-  - 단축키 **`Alt+Shift+K`** 즉시 변환 / **`Alt+Shift+Z`** 원문 100% 복구.
-  - 팝업 내 **오프라인 독립 변환기** 및 **내 로컬 상시 배제 규칙** 지원.
+  - **✨ 무료 한국어 문장 다듬기 비교 카드**(`Alt+Shift+P` · 오프라인 띄어쓰기 `v2.5` · 개인 용어 사전) 및 ```` ```코드블록``` ````·에러 로그 원형 `100%` 보존.
+  - 단축키 **`Alt+Shift+K`** 즉시 변환 / **`Alt+Shift+Z`** 최대 5단계 원문 복구.
+  - **🎨 OS 다크/라이트 자동 테마**(자동·라이트·다크 수동 전환), **Shadow DOM 격리 플로팅 위젯**, **2탭 팝업**(`[⚡ 변환기]` · `[⚙️ 규칙 · 설정]`), **선택형 추가 AI 사이트 6종 클릭 동의 확장** 지원.
 - **👑 Pro / Team (합리적 월 구독 예정 · 오프라인 WebCrypto 키 인증)**
-  - **팀장지휘 28종 동적 라우팅** + **코드집중** + **수식계산** + 질문유형별 심층 검증선 자동 결합.
-  - 직무 특화 스키마 팩 5종(CISO · FinOps · B2B Deal Desk · ITSM · Legal/DPA).
+  - **팀장지휘 32종 출력 계약(`4-Contract`) 동적 라우팅**(멀티턴 문맥 유지 · 이메일/보고서/공지 산출물 보호 · 1문1답/Plan-First 보호 · 동적 언어/분량) + **코드집중** + **수식계산** + 질문유형별 심층 검증선 자동 결합.
+  - 직무 특화 스키마 팩 5종(CISO · FinOps · B2B Deal Desk · ITSM · Legal/DPA) 및 **기기 좌석 관리(`1~5대` 인증/해제)**.
   - 월간 FinOps 절감 CSV/JSON 리포트 및 Team 전용 **전송 전 100% 로컬 DLP 마스킹**(API 키·JWT·PII·사내 도메인).
+
+---
+
+## 🆕 최근 업데이트 (`v3.7.1 ~ v3.7.2`)
+
+- **`v3.7.2` *(CWS 후속 업데이트 준비 완료)***
+  - 🎨 **OS 다크/라이트 자동 추종 & 수동 전환**: 시스템 테마(`prefers-color-scheme`) 자동 동기화 + `[자동 / 라이트 / 다크]` 3단 전환기, 라이트/다크 공통 고대비 활성 모드 칩 적용.
+  - 🧩 **Light-First 2탭 팝업 & Shadow DOM 완전 격리**: 팝업을 `[⚡ 변환기]`·`[⚙️ 규칙 · 설정]` 2탭으로 정돈하고, 인페이지 위젯·비교 카드를 `#k-token-shadow-host` Shadow DOM에 완전 격리해 호스트 사이트 스타일 간섭을 차단했습니다.
+  - 📖 **환영·사용설명서 10종 개편**: `32종 4-Contract` 비교 예시, 데이터 경계·보안 투명성 안내, 추가 AI 사이트 6종·기기 좌석 관리 가이드를 보강했습니다.
+- **`v3.7.1` *(CWS 심사 진행 중)***
+  - 👑 **팀장지휘 `4-Contract` 출력 계약 32종 개편**: 멀티턴 후속 대화 문맥 유지, 이메일·보고서·공지 산출물 보호(번역투 배제 · `[확인 필요]` 허구 방지), 1문1답/Plan-First 보호 가드, 목표 언어·분량 동적 `[OUTPUT]` 해석기 반영 및 오프라인 띄어쓰기 `v2.5` 정밀화.
 
 ---
 
@@ -90,9 +102,9 @@ K-Token Saver의 핵심 `초압축` 기능과 로컬 프라이버시 도구는 �
 
 - **Install & Web Guide**: **[Chrome Web Store (Chrome · Edge · Whale · Brave) ↗](https://chromewebstore.google.com/detail/mdckdfnpajfofkfpaindnfpjjeepganh)** · **[Web Landing & User Manual ↗](https://wonit0515.github.io/k-token-saver/)**
 - **Overview**: **K-Token Saver** is a Chrome MV3 extension that refines, structures, and compresses Korean prompts **100% locally inside the browser (`<1ms`)** on ChatGPT (`chatgpt.com`), Claude (`claude.ai`), and Gemini (`gemini.google.com`) to prevent wasted LLM output tokens.
-- **Free (Forever Free · Unlimited `COMPACT`)**: Cleans colloquial filler, isolates exclusions (`STRICT_EXCLUSION`), preserves code blocks/error logs, and supports offline Korean sentence polishing, `Alt+Shift+K` (optimize), and `Alt+Shift+Z` (restore original).
+- **Free (Forever Free · Unlimited `COMPACT`)**: Cleans colloquial filler, isolates exclusions (`STRICT_EXCLUSION`), preserves code blocks/error logs, and supports offline Korean sentence polishing (spacing `v2.5`), `Alt+Shift+K` (optimize), `Alt+Shift+Z` (up to 5-step undo), OS Dark/Light auto-theme, Shadow DOM widget isolation, 2-tab popup, and click-consent expansion for 6 optional AI web platforms.
 - **Domain Vocab Packs & Synergy Prompts**: Import domain JSON packs (`dev_cloud_pack.json`, `pm_report_pack.json`, `kr_typo_pack.json`) directly in the popup with zero reinstall, or copy 16 role-specific Custom Instruction profiles in [PROMPTS.md](./PROMPTS.md).
-- **Pro / Team & Enterprise**: Unlocks 28 dynamic directive templates, domain-specific verification checks, 5 domain schema packs, FinOps CSV/JSON exports, offline ECDSA P-256 licensing, and local pre-send DLP masking. See [ENTERPRISE_SECURITY.md](./ENTERPRISE_SECURITY.md).
+- **Pro / Team & Enterprise**: Unlocks 32 dynamic directive contracts (`4-Contract` multi-turn/deliverable/interactive/output guards), domain-specific verification checks, 5 domain schema packs, device seat management (`1–5` seats), FinOps CSV/JSON exports, offline ECDSA P-256 licensing, and local pre-send DLP masking. See [ENTERPRISE_SECURITY.md](./ENTERPRISE_SECURITY.md).
 - **Privacy & Minimal Permissions**: Requests only `storage` permission and the 3 supported AI host domains; **0 bytes sent to developer servers**, no external analytics, and no remote ad SDKs or remote scripts. See [PRIVACY.md](./PRIVACY.md).
 - **Community & Support**: Suggest vocabulary/patterns via GitHub Issues (`CC0-1.0` dictionaries in [`dictionary/`](./dictionary/)) or support development via [GitHub Sponsors](https://github.com/sponsors/Wonit0515) / [Ko-fi](https://ko-fi.com/wonit0515). This public repo hosts documentation, privacy policy, issue templates, and static community data only.
 

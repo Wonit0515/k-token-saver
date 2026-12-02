@@ -1,6 +1,6 @@
 # 개인정보처리방침 (Privacy Policy) — K-Token Saver
 
-- **최종 수정일**: 2026-11-30
+- **최종 수정일**: 2026-12-02
 - **개발자 / 문의**: WonIT0515 (`wonit0515@gmail.com`)
 - **적용 대상**: Chrome 확장 프로그램 **K-Token Saver** (Manifest V3)
 
@@ -25,7 +25,7 @@
 | 로컬 상시 배제 규칙 | 사용자가 직접 입력한 상시 제외 키워드 유지 | ❌ 없음 *(Pro 사용자가 다기기 동기화 옵션을 직접 켠 경우에만 본인 Chrome 계정 `storage.sync` 활용)* |
 | 개인 용어·교정 학습 사전 | 사용자가 직접 등록한 용어, 편집 학습 교정 쌍, 접미 패턴, 커뮤니티 사전 JSON 가져오기 내역 유지 | ❌ 없음 |
 | 로컬 패턴 개선 카운터 | 띄어쓰기 미분절·복구 실행 횟수 등 **숫자 카운터만** 집계(프롬프트 원문 저장 안 함) | ❌ 없음 |
-| 위젯 화면 상태·제휴 배너 숨김 | 플로팅 위젯 위치·미니 모드·무료 버전 12시간 배너 숨김 및 순환 상태 유지 | ❌ 없음 |
+| 위젯 화면 상태·테마·제휴 배너 숨김 | 플로팅 위젯 위치·미니 모드·UI 화면 테마 설정(`auto`/`light`/`dark`)·무료 버전 12시간 배너 숨김 및 순환 상태 유지 | ❌ 없음 |
 | 라이선스 티켓·설치 식별자 및 Team DLP 설정 | Pro/Team 기능 인증을 위한 기기 귀속 서명 티켓, 무작위 로컬 설치 UUID(개인/하드웨어 식별자 아님), 전송 전 마스킹 설정·사용자 지정 도메인 유지 | ❌ 기본 없음 *(아래 3항 [인증]/[해제] 클릭 시에만 사용)* |
 | 선택형 AI 정밀 다듬기 설정 *(기본 OFF)* | 사용자가 직접 입력한 공급자·모델·API 키 또는 로컬 Ollama 주소 보관 | ❌ 기본 없음 *(아래 3항 Opt-In 시에만 사용)* |
 | 최근 변환 이력 *(Pro 전용 최대 80건)* | 팝업 내 최근 변환 이력 미리보기 및 사용자 로컬 CSV/JSON 내보내기 | ❌ 없음 |
@@ -70,7 +70,7 @@
 <summary>🌐 <b>Privacy Policy (English Summary)</b></summary>
 
 1. **Zero-Server · Zero-Exfiltration (Default 100% Local)**: By default, K-Token Saver does **not** collect, transmit, sell, or share user prompts, conversations, sensitive data, or personal identifiers with any developer server or third party. All prompt optimization, sentence polishing, spacing restoration, local DLP masking, and client-side license signature verification run strictly inside the browser, with zero external analytics, ad SDKs, tracking pixels, or remote JS loading.
-2. **Browser Local Storage (`chrome.storage`)**: `chrome.storage.local` stores only non-prompt operational settings and local counters (token/KRW savings stats, custom exclusion rules, personal glossary/suffix rules, anonymized integer pattern counters, widget state/12h sponsor dismiss timestamp, device-bound license ticket & randomly generated extension-local UUID, DLP domains, optional BYOK settings, and Pro local conversion preview up to 80 items). Pro users who manually opt in use their own browser's `chrome.storage.sync` for custom exclusion rules.
+2. **Browser Local Storage (`chrome.storage`)**: `chrome.storage.local` stores only non-prompt operational settings and local counters (token/KRW savings stats, custom exclusion rules, personal glossary/suffix rules, anonymized integer pattern counters, widget state/UI theme preference `auto`/`light`/`dark`/12h sponsor dismiss timestamp, device-bound license ticket & randomly generated extension-local UUID, DLP domains, optional BYOK settings, and Pro local conversion preview up to 80 items). Pro users who manually opt in use their own browser's `chrome.storage.sync` for custom exclusion rules.
 3. **Strictly Opt-In / User-Triggered External Connections (Disabled by Default)**:
    - **Optional AI Rewriter (Default: OFF)**: Makes external requests only if the user explicitly enables it and enters their own API key (Google Gemini or HTTPS OpenAI-compatible endpoint) or local Ollama (`127.0.0.1` / `localhost`) URL, with optional pre-send DLP masking.
    - **Voluntary GitHub Issue Links**: Clicking `[GitHub 제안]` / `[최신]` / `[패턴 제보]` only opens an official GitHub web form upon explicit user click (0 background transmissions). `[패턴 제보]` replaces detected PII/secrets with anonymized placeholders (`{EMAIL}`, `{SECRET}`, etc.) and shows a preview before the user decides to open/submit on GitHub.

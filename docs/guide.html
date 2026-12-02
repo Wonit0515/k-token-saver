@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self' data:; base-uri 'self'; form-action 'none'">
-  <title>K-Token Saver v3.6 기능별 사용자 설명서 (웹 안내)</title>
+  <title>K-Token Saver v3.7.2 기능별 사용자 설명서 (웹 안내)</title>
   <meta name="description" content="K-Token Saver의 8대 기능(무료 문장 다듬기, 초압축 변환, 원문 복구, 사전 학습, BYOK/Ollama, 로컬 DLP, 다기기 동기화, 익명 패턴 제보) 상세 사용 설명서와 단축키 안내입니다.">
   <link rel="canonical" href="https://wonit0515.github.io/k-token-saver/guide.html">
   <link rel="icon" type="image/png" href="./assets/icon128.png">
@@ -147,9 +147,9 @@
 <body>
   <div class="wrap">
     <div class="hero">
-      <span class="badge">K-Token Saver v3.6 · 공식 웹 사용자 설명서</span>
+      <span class="badge">K-Token Saver v3.7.2 · 공식 웹 사용자 설명서</span>
       <h1>📖 기능별 사용자 설명서 (어떤 기능이고, 어떻게 동작하나요?)</h1>
-      <p class="sub">K-Token Saver는 <b>ChatGPT · Claude · Gemini</b> 입력창 우측 하단 <b>플로팅 위젯</b>과 브라우저 상단 <b>팝업 대시보드</b> 두 곳에서 100% 브라우저 내부(&lt;1ms)로 동작합니다.</p>
+      <p class="sub">K-Token Saver는 <b>기본 3사(ChatGPT · Claude · Gemini) + 선택 추가 AI 6종</b> 입력창의 <b>Shadow DOM 격리 플로팅 위젯</b>과 브라우저 상단 <b>2탭 팝업 대시보드</b>(<code>[⚡ 변환기]</code> · <code>[⚙️ 규칙 · 설정]</code> · OS 다크/라이트 자동 테마)에서 100% 브라우저 내부(&lt;1ms)로 동작합니다.</p>
       <div style="margin-top: 14px;">
         <a class="btn-link" href="https://chromewebstore.google.com/detail/mdckdfnpajfofkfpaindnfpjjeepganh">⚡ Chrome 웹 스토어 무료 설치</a>
         <a class="btn-link btn-outline" href="./index.html">← 공식 소개 페이지로</a>
@@ -208,7 +208,7 @@
           <span class="badge">기능 3 · Free vs Pro</span>
           <h3>🗜️ 초압축 vs 👑 팀장지휘 · 💻 코드 · 📐 수식</h3>
           <div class="manual-q">Q. 각 모드는 무엇이 다른가요?</div>
-          <p class="manual-p"><b>🗜️ 초압축(Free 무제한)</b>은 태그 오버헤드를 최소화해 깔끔하게 과업·배제 조건만 압축합니다. <b>👑 팀장지휘 / 💻 코드 / 📐 수식(Pro)</b>은 질문 성격(장애 분석, 구현, 아키텍처, 비교, 수식·증명 등) 28종을 자동 판별해 전문 지휘 구조와 질문유형별 심층 검증선, 직무 스키마 팩 5종(CISO·FinOps·Deal Desk·ITSM·DPA)을 자동 결합합니다.</p>
+          <p class="manual-p"><b>🗜️ 초압축(Free 무제한)</b>은 태그 오버헤드를 최소화해 깔끔하게 과업·배제 조건만 압축합니다. <b>👑 팀장지휘 / 💻 코드 / 📐 수식(Pro)</b>은 질문 성격과 <code>4-Contract</code> 출력 계약 32종(멀티턴 문맥 유지·이메일/보고서/공지 산출물 보호·1문1답/Plan-First 보호·동적 출력)을 자동 판별해 전문 지휘 구조와 심층 검증선, 직무 스키마 팩 5종(CISO·FinOps·Deal Desk·ITSM·DPA)을 자동 결합합니다.</p>
           <div class="manual-q">Q. 어떻게 사용하나요?</div>
           <p class="manual-p">위젯이나 팝업 상단 칩을 눌러 전환합니다. 무료 사용자는 <code>🗜️ 초압축</code>을 제한 없이 쓰며, 팝업 <b>오프라인 독립 변환기</b>에서도 다른 사이트(메일·메모장 등)에 붙여넣을 변환문을 미리 만들어 <code>📋 복사</code>할 수 있습니다.</p>
         </div>
@@ -237,7 +237,7 @@
           <div class="manual-q">Q. 어떤 기능인가요?</div>
           <p class="manual-p">실수로 AWS 키, OpenAI/Slack API 키, JWT, 이메일, 휴대폰·주민번호, 사내 비공개 IP·도메인을 AI에 붙여넣었을 때 브라우저 밖으로 나가기 전에 <code>[REDACTED_API_KEY_1]</code>, <code>[REDACTED_CORP_DOMAIN_1]</code> 형태로 가려주는 기능입니다.</p>
           <div class="manual-q">Q. 어떻게 사용하고 복구하나요?</div>
-          <p class="manual-p">Team 라이선스 인증 후 팝업 하단에서 <b>전송 전 로컬 DLP</b>를 켜고, 가릴 사내 도메인(예: <code>corp.internal</code>)을 쉼표로 적어두면 변환과 동시에 자동 치환됩니다. <span class="kbd-chip">Alt+Shift+Z</span>를 누르면 입력했던 원문 그대로 복구되며, 팝업 이력에도 실제 비밀키는 남기지 않습니다.</p>
+          <p class="manual-p">Team 라이선스 인증 후 팝업 <b><code>[⚙️ 규칙 · 설정]</code></b> 탭에서 <b>전송 전 로컬 DLP</b>를 켜고, 가릴 사내 도메인(예: <code>corp.internal</code>)을 쉼표로 적어두면 변환과 동시에 자동 치환됩니다. <span class="kbd-chip">Alt+Shift+Z</span>를 누르면 입력했던 원문 그대로 복구되며, 팝업 이력에도 실제 비밀키는 남기지 않습니다.</p>
         </div>
 
         <div class="manual-card">
@@ -253,7 +253,7 @@
           <span class="badge">기능 8 · 위젯 · 제보</span>
           <h3>🧩 플로팅 위젯 조작 &amp; 🧪 익명 패턴 제보</h3>
           <div class="manual-q">Q. 위젯이 입력창을 가리거나 이동하고 싶을 땐 어떻게 하나요?</div>
-          <p class="manual-p">위젯 왼쪽 점 6개 핸들을 끌어 원하는 위치로 옮기면 새로고침 후에도 위치가 기억됩니다. <code>—</code> 버튼으로 미니 접기를 켤 수 있고, 위젯이 AI 입력창과 겹치면 하단 제휴 바가 자동으로 숨겨집니다. 무료 버전 하단 배너의 <code>✕</code>를 누르면 <b>12시간</b> 동안 숨겨집니다(Pro/Team은 영구 비노출).</p>
+          <p class="manual-p">위젯은 <b>Shadow DOM</b>에 완전 격리되어 호스트 AI 화면 스타일과 충돌하지 않으며, 왼쪽 점 6개 핸들을 끌어 원하는 위치로 옮기면 새로고침 후에도 기억됩니다. <code>—</code> 버튼으로 미니 접기를 켤 수 있고, 위젯이 AI 입력창과 겹치면 하단 제휴 바가 자동으로 숨겨집니다. 무료 버전 하단 배너의 <code>✕</code>를 누르면 <b>12시간</b> 동안 숨겨집니다(Pro/Team은 영구 비노출).</p>
           <div class="manual-q">Q. 🧪 패턴 제보는 안전한가요?</div>
           <p class="manual-p">문장 다듬기 카드에서 <b>🧪 패턴 제보</b>를 누르면 이메일·계좌·전화번호·이름·비밀키·큰 숫자를 <code>{EMAIL}</code>, <code>{PERSON}</code>, <code>{SECRET}</code> 등으로 비식별 치환한 <b>미리보기</b>를 먼저 보여줍니다. 내용을 확인한 뒤 직접 <b>GitHub 패턴 제보 열기</b>를 눌렀을 때만 등록 양식이 열립니다.</p>
         </div>
