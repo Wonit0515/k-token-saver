@@ -34,11 +34,11 @@
 
 ## 🆕 최근 업데이트 (`v3.7.1 ~ v3.7.2`)
 
-- **`v3.7.2` *(CWS 후속 업데이트 준비 완료)***
+- **`v3.7.2` *(CWS 심사 진행 중)***
   - 🎨 **OS 다크/라이트 자동 추종 & 수동 전환**: 시스템 테마(`prefers-color-scheme`) 자동 동기화 + `[자동 / 라이트 / 다크]` 3단 전환기, 라이트/다크 공통 고대비 활성 모드 칩 적용.
   - 🧩 **Light-First 2탭 팝업 & Shadow DOM 완전 격리**: 팝업을 `[⚡ 변환기]`·`[⚙️ 규칙 · 설정]` 2탭으로 정돈하고, 인페이지 위젯·비교 카드를 `#k-token-shadow-host` Shadow DOM에 완전 격리해 호스트 사이트 스타일 간섭을 차단했습니다.
   - 📖 **환영·사용설명서 10종 개편**: `32종 4-Contract` 비교 예시, 데이터 경계·보안 투명성 안내, 추가 AI 사이트 6종·기기 좌석 관리 가이드를 보강했습니다.
-- **`v3.7.1` *(CWS 심사 진행 중)***
+- **`v3.7.1` *(CWS 배포 완료)***
   - 👑 **팀장지휘 `4-Contract` 출력 계약 32종 개편**: 멀티턴 후속 대화 문맥 유지, 이메일·보고서·공지 산출물 보호(번역투 배제 · `[확인 필요]` 허구 방지), 1문1답/Plan-First 보호 가드, 목표 언어·분량 동적 `[OUTPUT]` 해석기 반영 및 오프라인 띄어쓰기 `v2.5` 정밀화.
 
 ---
@@ -82,6 +82,16 @@
 
 ---
 
+## 🗺️ 향후 업데이트 방향 (Roadmap Direction)
+
+후원자 여러분의 응원은 무료 코어 기능(`초압축` · `문장 다듬기` · `Zero-Exfiltration`)을 영구 무료로 유지하고 아래 개선을 빠르게 이어가는 원동력이 됩니다.
+
+- **🔤 한국어 품질 & AI 플랫폼 상시 대응**: 커뮤니티 제보 기반 신조어·띄어쓰기·문장 패턴 지속 보강 및 AI 웹 UI 변화·신규 플랫폼 호환성 유지
+- **📊 실무 이력 · FinOps 리포트 경험 강화**: 변환 이력 키워드 검색 및 Before/After 비교(Diff) 뷰, 월간 절감 요약 리포트(인쇄/PDF) 지원
+- **🛡️ 팀 · 기업용 프라이버시 & 중앙 관리 확장**: 조직 맞춤 로컬 DLP 규칙, 관리자 정책 배포 지원, 부서별 절감 통계 및 간편 구독 연동
+
+---
+
 ## ☕ 개발 후원 & 서포터 리워드 (Support This Project)
 
 K-Token Saver의 핵심 `초압축` 기능과 로컬 프라이버시 도구는 영구 무료로 제공됩니다.  
@@ -106,7 +116,7 @@ K-Token Saver의 핵심 `초압축` 기능과 로컬 프라이버시 도구는 �
 - **Domain Vocab Packs & Synergy Prompts**: Import domain JSON packs (`dev_cloud_pack.json`, `pm_report_pack.json`, `kr_typo_pack.json`) directly in the popup with zero reinstall, or copy 16 role-specific Custom Instruction profiles in [PROMPTS.md](./PROMPTS.md).
 - **Pro / Team & Enterprise**: Unlocks 32 dynamic directive contracts (`4-Contract` multi-turn/deliverable/interactive/output guards), domain-specific verification checks, 5 domain schema packs, device seat management (`1–5` seats), FinOps CSV/JSON exports, offline ECDSA P-256 licensing, and local pre-send DLP masking. See [ENTERPRISE_SECURITY.md](./ENTERPRISE_SECURITY.md).
 - **Privacy & Minimal Permissions**: Requests only `storage` permission and the 3 supported AI host domains; **0 bytes sent to developer servers**, no external analytics, and no remote ad SDKs or remote scripts. See [PRIVACY.md](./PRIVACY.md).
-- **Community & Support**: Suggest vocabulary/patterns via GitHub Issues (`CC0-1.0` dictionaries in [`dictionary/`](./dictionary/)) or support development via [GitHub Sponsors](https://github.com/sponsors/Wonit0515) / [Ko-fi](https://ko-fi.com/wonit0515). This public repo hosts documentation, privacy policy, issue templates, and static community data only.
+- **Roadmap Direction & Support**: Ongoing Korean dictionary/spacing updates, host AI UI compatibility, searchable Before/After conversion Diff & PDF FinOps reports, and enterprise `storage.managed` policy / custom DLP support. Suggest vocabulary/patterns via GitHub Issues (`CC0-1.0` dictionaries in [`dictionary/`](./dictionary/)) or support development via [GitHub Sponsors](https://github.com/sponsors/Wonit0515) / [Ko-fi](https://ko-fi.com/wonit0515). This public repo hosts documentation, privacy policy, issue templates, and static community data only.
 
 </details>
 
